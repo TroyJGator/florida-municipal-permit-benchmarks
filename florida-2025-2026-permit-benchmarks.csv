@@ -1,0 +1,13 @@
+metro,trade,permits_2025_2026,median_usd,p25_usd,p75_usd,source_url
+Orlando,HVAC,8042,8695,4138,14215,https://floridapermitindex.com/orlando/hvac
+Orlando,Roofing,6972,11480,6108,20979,https://floridapermitindex.com/orlando/roofing
+Orlando,Electrical,12908,3000,1197,13000,https://floridapermitindex.com/orlando/electrical
+Orlando,Plumbing,6970,3500,1800,7000,https://floridapermitindex.com/orlando/plumbing
+Miami-Dade County,HVAC,11197,30000,4900,150000,https://floridapermitindex.com/miami-dade/hvac
+Miami-Dade County,Roofing,9745,21000,12900,48125,https://floridapermitindex.com/miami-dade/roofing
+Miami-Dade County,Electrical,28924,24236,4075,100000,https://floridapermitindex.com/miami-dade/electrical
+Miami-Dade County,Plumbing,11871,30000,8500,108035,https://floridapermitindex.com/miami-dade/plumbing
+Cape Coral / SWFL,HVAC,6489,8725,7000,11000,https://floridapermitindex.com/cape-coral/hvac
+Cape Coral / SWFL,Roofing,2522,16883,13000,29509,https://floridapermitindex.com/cape-coral/roofing
+Cape Coral / SWFL,Electrical,3397,12000,1500,22571,https://floridapermitindex.com/cape-coral/electrical
+Cape Coral / SWFL,Plumbing,1172,4951,2019,7944,https://floridapermitindex.com/cape-coral/plumbing
